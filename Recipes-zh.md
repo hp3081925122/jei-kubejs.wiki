@@ -12,8 +12,9 @@ JEIKubeJSEvents.registerRecipes(event => {
     .slot('in', 'minecraft:diamond')
     .slot('fuel', '#minecraft:coals')
     .stack('out', '2x minecraft:nether_star')
+    .slotTooltip('out', Text.gold('稀有产物'), '成功率 50%')
     .text('time', '需要 30 秒')
-    .tooltip('info', Text.gold('稀有产物'), '成功率 50%'))
+    .tooltip('info', Text.gray('祭坛必须保持点燃')))
 })
 ```
 
@@ -23,6 +24,7 @@ JEIKubeJSEvents.registerRecipes(event => {
 | `stack(name, ...stacks)` | 往槽位里放带数量和数据的物品（`'4x minecraft:diamond'`），传多个会轮换。适合输出槽。 |
 | `text(name, text)` | 填分类里的 `text(...)` |
 | `tooltip(name, ...lines)` | 填分类里的 `tooltipArea(...)` |
+| `slotTooltip(name, ...lines)` | 在槽位里物品自己的提示下面追加几行，例如概率或条件。不要在槽位上叠一个 `tooltipArea` 来做这件事：鼠标在槽位上时 JEI 显示的是物品提示，不是提示区。 |
 | `scrollText(name, ...lines)` | 填分类里的 `scrollText(...)` |
 | `data(key, value)` | 存任意数据给回调用，回调里用 `ctx.recipe.getData(key)` 读取 |
 | `skip()` | 丢掉这条配方，在 `fromRecipeType` 里用 |

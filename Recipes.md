@@ -12,8 +12,9 @@ JEIKubeJSEvents.registerRecipes(event => {
     .slot('in', 'minecraft:diamond')
     .slot('fuel', '#minecraft:coals')
     .stack('out', '2x minecraft:nether_star')
+    .slotTooltip('out', Text.gold('Rare result'), '50% chance')
     .text('time', 'Takes 30 s')
-    .tooltip('info', Text.gold('Rare result'), '50% chance'))
+    .tooltip('info', Text.gray('The altar must stay lit')))
 })
 ```
 
@@ -23,6 +24,7 @@ JEIKubeJSEvents.registerRecipes(event => {
 | `stack(name, ...stacks)` | Puts item stacks with counts and data into a slot (`'4x minecraft:diamond'`). Several stacks cycle. Use it for outputs. |
 | `text(name, text)` | Fills a `text(...)` element of the category |
 | `tooltip(name, ...lines)` | Fills a `tooltipArea(...)` |
+| `slotTooltip(name, ...lines)` | Adds lines below the tooltip of the item in a slot, for example chances or conditions. Use this instead of a `tooltipArea` on top of a slot: JEI shows the item's tooltip there, not the area's. |
 | `scrollText(name, ...lines)` | Fills a `scrollText(...)` |
 | `data(key, value)` | Stores any value for your callbacks: read it with `ctx.recipe.getData(key)` |
 | `skip()` | Drops this recipe. Used inside `fromRecipeType`. |
