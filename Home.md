@@ -2,25 +2,35 @@
 
 # JEI KubeJS
 
-JEI KubeJS lets you create your own JEI recipe categories from KubeJS client scripts: page layout, slots, arrows and flames, textures, text, tooltips, scroll areas, catalysts and click areas on container screens. No Java needed.
+JEI KubeJS lets you create your own JEI recipe categories from KubeJS client scripts: page layout, slots, fluid tanks, arrows and flames, textures, text, tooltips, scroll areas, catalysts and click areas on container screens. No Java needed.
 
-| Minecraft | Loader | Requires |
-|---|---|---|
-| 1.21.1 | NeoForge 21.1+ | JEI 19.x, KubeJS 2101, Rhino |
-| 1.20.1 | Forge 47+ | JEI 15.x, KubeJS 2001, Rhino, Architectury |
+The two versions differ in a few places (mainly reading recipe JSON in multiplayer), so each has its own pages. Pick yours:
 
-The script API is the same on both versions. Every page of this Wiki applies to both.
+| Minecraft | Loader | Requires | Server |
+|---|---|---|---|
+| [1.21.1](1.21.1-Getting-Started) | NeoForge 21.1+ | JEI 19.x, KubeJS 2101, Rhino | Not needed |
+| [1.20.1](1.20.1-Getting-Started) | Forge 47+ | JEI 15.x, KubeJS 2001, Rhino, Architectury | Optional, needed only for `recipe.json()` in multiplayer |
 
-## Pages
+## 1.21.1 NeoForge
 
-- [Getting Started](Getting-Started): install, first category, reloading
-- [Categories](Categories): size, icon, slots, catalysts, click areas
-- [Drawing](Drawing): arrows, flames, textures, progress bars, text, tooltips, scroll areas
-- [Recipes](Recipes): adding recipes by hand and converting a whole recipe type
-- [Callbacks](Callbacks): `onDraw`, `onTooltip` and the `ctx` object
-- [JEI Textures](JEI-Textures): textures that ship with JEI and can be used without drawing your own
-- [Troubleshooting](Troubleshooting): log messages, common mistakes, version differences
+- [Getting Started](1.21.1-Getting-Started): install, first category, reloading
+- [Categories](1.21.1-Categories): size, icon, slots, tanks, catalysts, click areas
+- [Drawing](1.21.1-Drawing): arrows, flames, textures, progress bars, text, tooltips, scroll areas
+- [Recipes](1.21.1-Recipes): adding recipes by hand, converting a recipe type, copying a JEI category, reading recipe JSON
+- [Callbacks](1.21.1-Callbacks): `onDraw`, `onTooltip` and the `ctx` object
+- [JEI Textures](1.21.1-JEI-Textures): textures that ship with JEI
+- [Troubleshooting](1.21.1-Troubleshooting): log messages, common mistakes, porting from the other version
 
-## Full example
+Full example: [`examples/all_features.js`](https://github.com/hp3081925122/jei-kubejs/blob/main/examples/all_features.js)
 
-[`examples/all_features.js`](https://github.com/hp3081925122/jei-kubejs/blob/main/examples/all_features.js) uses every feature. Copy it to `kubejs/client_scripts/` to try it.
+## 1.20.1 Forge
+
+- [Getting Started](1.20.1-Getting-Started): install, first category, reloading
+- [Categories](1.20.1-Categories): size, icon, slots, tanks, catalysts, click areas
+- [Drawing](1.20.1-Drawing): arrows, flames, textures, progress bars, text, tooltips, scroll areas
+- [Recipes](1.20.1-Recipes): adding recipes by hand, converting a recipe type, copying a JEI category, reading recipe JSON
+- [Callbacks](1.20.1-Callbacks): `onDraw`, `onTooltip` and the `ctx` object
+- [JEI Textures](1.20.1-JEI-Textures): textures that ship with JEI
+- [Troubleshooting](1.20.1-Troubleshooting): log messages, common mistakes, porting from the other version
+
+Full example: [`examples/all_features.js`](https://github.com/hp3081925122/jei-kubejs/blob/1201forge/examples/all_features.js)
